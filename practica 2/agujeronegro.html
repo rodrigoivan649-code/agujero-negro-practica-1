@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gargantua - Agujero Negro Realista</title>
+<link rel="stylesheet" href="agujeronegro.css">
+</head>
+<body>
+<div id="info">ESPACIO: pausa | CLICK+ARRASSTRA: orbitar | RUEDA: zoom | F: auto-zoom</div>
+<div id="controls">
+<button class="ctrl-btn" id="btnPause" title="Pausa/Reanudar">⏸</button>
+<button class="ctrl-btn" id="btnMusic" title="Música On/Off">♫</button>
+<button class="ctrl-btn" id="btnZoomToggle" title="Auto-zoom">⟲</button>
+<button class="ctrl-btn" id="btnReset" title="Resetear vista">⌖</button>
+</div>
+<div id="loading"><div class="spinner"></div><span>Cargando universo...</span></div>
+<script type="importmap">
+{
+"imports": {
+"three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+"three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+}
+}
+</script>
+<script type="module" src="agujeronegro.js"></script>
+</body>
+</html>
